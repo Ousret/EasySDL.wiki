@@ -14,4 +14,4 @@ To build your code with ESDL, you need to add in yourfile.c
 `#include <ESDL.h>`
 
 And in your makefile set CFLAGS as
-``sdl-config --libs --cflags` -lSDL_image -lSDL_ttf -lSDL_mixer -lESDL`
+`'sdl-config --libs --cflags' -lSDL_image -lSDL_ttf -lSDL_mixer -lESDL`
